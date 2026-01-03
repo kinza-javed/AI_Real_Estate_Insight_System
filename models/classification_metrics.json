@@ -1,0 +1,8 @@
+{
+  "logistic": {
+    "accuracy": 0.7917516606517078
+  },
+  "random_forest": {
+    "accuracy": 0.9546262879857733
+  }
+}
